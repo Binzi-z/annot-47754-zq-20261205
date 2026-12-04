@@ -1,0 +1,31 @@
+{
+  "roots": [
+    1,
+    2
+  ],
+  "approvedRotation": [
+    1,
+    2
+  ],
+  "modules": [
+    "core",
+    "cache"
+  ],
+  "withdrawals": [
+    [
+      "cache",
+      8
+    ]
+  ],
+  "backupCounter": 12,
+  "crashCuts": [
+    [
+      "counter",
+      "withdrawal"
+    ],
+    [
+      "withdrawal",
+      "counter"
+    ]
+  ]
+}
